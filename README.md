@@ -49,8 +49,8 @@ OSDAdapter#Description - Description of the network adapter if set
 ## LINKS
 ```
 SCCM OSD Migrate Network Adapter Settings and associated variables - https://learn.microsoft.com/en-us/intune/configmgr/osd/understand/task-sequence-variables#OSDMigrateAdapterSettings
-Legacy MDT Capture Network Settings - https://learn.microsoft.com/en-us/intune/configmgr/mdt/task-sequence-steps#capture-network-settings
-Legacy ZTINICConfig.wsf - https://learn.microsoft.com/en-us/intune/configmgr/mdt/scripts#ztinicconfigwsf
+Legacy MDT Capture Network Settings task sequence step - https://learn.microsoft.com/en-us/intune/configmgr/mdt/task-sequence-steps#capture-network-settings
+Legacy MDT ZTINICConfig.wsf - https://learn.microsoft.com/en-us/intune/configmgr/mdt/scripts#ztinicconfigwsf
 ```
 
 ## CHANGELOG
